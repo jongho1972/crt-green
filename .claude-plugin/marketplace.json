@@ -1,0 +1,5 @@
+{
+  "name": "crt-green",
+  "owner": { "name": "jongho1972" },
+  "plugins": [{ "name": "crt-green", "source": "./" }]
+}
