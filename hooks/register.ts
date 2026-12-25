@@ -54,9 +54,8 @@ const LOOK: ThemeSetArgs = {
     Heading: { fontFamily: ['mono'], fontWeight: 'bold' },
     UserMessage: {
       color: '#33ff33',
-      backgroundColor: '#0b160b',
-      borderColor: '#1c7a1c',
-      borderWidth: 1,
+      backgroundColor: '#174017',
+      borderWidth: 0,
       radius: 2,
     },
     ToolUse: { fontFamily: ['mono'] },
