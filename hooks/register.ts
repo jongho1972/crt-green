@@ -6,7 +6,7 @@ import { makeColors } from './make-colors.js'
 const { theme } = makeColors({
   label: 'CRT Green',
   only: 'dark',
-  contrast: 'more',
+  // contrast: 'more'는 넣지 않는다. 앱이 안내 문구를 text-secondary 색으로 덮어쓴다.
   roles: {
     accent: '#33ff33',
     danger: '#ff4d4d',
