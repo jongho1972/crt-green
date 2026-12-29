@@ -23,7 +23,7 @@ const { theme } = makeColors({
         'surface-3': '#0f1d0f',
         'text-primary': '#33ff33',
         'text-secondary': '#29cc29',
-        'text-muted': '#22a322',
+        'text-muted': '#7a857a',
       },
     },
   },
